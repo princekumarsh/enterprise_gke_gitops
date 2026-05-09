@@ -2,13 +2,13 @@
 **/.terraform/*
 *.tfstate
 *.tfstate.*
+*.tfplan
 crash.log
 override.tf
 override.tf.json
 *.tfvars
 terraform.rc
 terraform.tfvars
-.terraform.lock.hcl
 
 # Kubernetes Secrets
 *.pem
@@ -19,6 +19,9 @@ acme.json
 # kubeconfig
 kubeconfig
 .kube/
+
+# Sensitive credentials
+service-account*.json
 
 # Env files
 .env
@@ -37,6 +40,7 @@ venv/
 # OS
 .DS_Store
 Thumbs.db
+*.swp
 
 # Logs
 *.log
