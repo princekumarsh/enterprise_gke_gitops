@@ -1,0 +1,42 @@
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+*.tfvars
+terraform.rc
+terraform.tfvars
+.terraform.lock.hcl
+
+# Kubernetes Secrets
+*.pem
+*.key
+*.crt
+acme.json
+
+# kubeconfig
+kubeconfig
+.kube/
+
+# Env files
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

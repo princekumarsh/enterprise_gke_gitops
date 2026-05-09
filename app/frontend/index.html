@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>ThunderWeb</title>
+</head>
+<body>
+  <h1>ThunderWeb App</h1>
+
+  <button onclick="callApi()">Call Backend</button>
+
+  <p id="result"></p>
+
+  <script>
+    async function callApi() {
+      const res = await fetch("/api1");
+      const data = await res.json();
+      document.getElementById("result").innerText = JSON.stringify(data);
+    }
+  </script>
+</body>
+</html>
